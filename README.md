@@ -1,6 +1,15 @@
-# 🤝 Colabration
+# ✅ Vazifalar ro‘yxati
 
-HTML, CSS va JavaScript yordamida yaratilgan veb-loyiha.
+Kundalik vazifalarni yozib borish va kuzatish uchun sodda veb-ilova.
+
+## ✨ Imkoniyatlar
+
+- ➕ Yangi vazifa qo‘shish
+- ☑️ Bajarilgan vazifani belgilash (matn ustidan chiziq tortiladi)
+- 🗑️ Vazifani o‘chirish
+- 🔢 Qolgan vazifalar sonini ko‘rsatish
+- 💾 Vazifalarni brauzer xotirasida (`localStorage`) saqlash
+- 🌙 Qurilma sozlamasiga qarab yorug‘ yoki qorong‘i rejim
 
 ## 🛠️ Tech Stack
 
@@ -12,9 +21,9 @@ HTML, CSS va JavaScript yordamida yaratilgan veb-loyiha.
 
 | Fayl | Vazifasi |
 |---|---|
-| `index.html` | Sahifa tuzilishi va matnlari |
-| `style.css` | Sahifa dizayni |
-| `script.js` | Sahifadagi interaktiv funksiyalar |
+| `index.html` | Sahifa tuzilishi |
+| `style.css` | Dizayn va qorong‘i rejim |
+| `script.js` | Vazifalarni qo‘shish, belgilash, o‘chirish va saqlash |
 
 ## 🚀 Ishga tushirish
 
